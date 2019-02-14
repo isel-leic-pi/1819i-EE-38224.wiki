@@ -1,1 +1,4 @@
-Welcome to the 1819i-EE-38224 wiki!
+.[Rotas API FOCA](https://github.com/isel-leic-pi/LI51N-G15/wiki/Rotas-API)
+
+.[Relatório](https://github.com/isel-leic-pi/LI51N-G15/wiki/Relatorio)
+
