@@ -17,3 +17,4 @@ Rotas API
 
 Relativamente á época especial, não só foram efetuadas todas as alterações pedidas como também foram adicionadas várias melhorias a nível do tratamento de erros e a nível do mock.
 Foram adicionados ao POSTMAN testes para verificar duplicação de inserção de grupos, de cópia de grupos e de edição de grupos para validar os nomes duplicados.
+(os testes do postman convém serem corridos com 300ms delay pois os resultados não estão a ser verificados pelo _refresh)
