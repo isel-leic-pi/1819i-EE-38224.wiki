@@ -1,0 +1,28 @@
+Este projecto esta dividido em duas partes, servidor e cliente, respetivamente.
+
+## Servidor:
+
+* foca-server -> criação do servidor 
+* foca-services -> Implementação dos serviços disponíveis pela aplicação
+* foca-db -> metodos de ligação a base de dados
+* football-data -> metodos de pesquisa na web api
+* foca-web-api -> criação as rotas a serem executadas pelo servidor
+* auth.js -> implementação dos comandos de signup, login e logout
+* auth-web-api-> criação de rotas para comandos de signup, login e logout
+
+##  Cliente:
+1. img -> pasta com imagens a ser usadas na aplicação
+
+2. js -> pasta de controlo entre input do utilizador e resposta por parte da aplicação
+
+* entry - controlo da navegação na pagina
+* home - pagina principal 
+* competitions - pesquisa de competições
+* teamsFromLeague - pesquisa de competições por id
+* groups - criar/editar grupos e inserir/remover equipas de um grupo (1) 
+* matches - visualizar jogos das equipas de um grupo entre duas datas (1)
+
+3. views -> representação grafica de cada funcionalidade da aplicação
+ 
+
+>(1)É necessário estar "logado" para visualizar
