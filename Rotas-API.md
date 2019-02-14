@@ -18,6 +18,10 @@ Comando que irá criar um grupo no servidor ElasticSearch passando como parâmet
 
 Comando que, recebendo um id, retorna um grupo especifico representado por um objecto que terá toda a informação, ou seja, campos id, name, description e um array com todas as equipas.
 
+    GET http://localhost:3000/foca/groups/{{groupId}}/copy/{{newGroupName}}
+
+Comando que, recebendo um id de grupo, retorna um novo grupo com a informação do especificado por groupId, mas com um novo id e nome.
+
     GET http://localhost:3000/foca/groups
 
 Comando que retorna todos os grupos criados, retornando um objecto com um array com todos os objectos group cujo o conteúdo já foi referido no comando anterior.
