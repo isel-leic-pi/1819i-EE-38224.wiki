@@ -10,4 +10,4 @@ Com isto, o Utilizador apenas de terá de interagir que com a interface cliente 
 
 Rotas API
 
-É possivel testar a aplicação através do POSTMAN, importando a nossa colecção e executando os comandos, pela ordem em que estão, ou correndo os testes unitários.
+É possivel testar a aplicação através do POSTMAN, importando a nossa colecção e variáveis globais e executando os comandos, pela ordem em que estão, ou correndo os testes unitários.
