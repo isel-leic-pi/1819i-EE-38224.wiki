@@ -1,8 +1,8 @@
 Este projecto esta dividido em duas partes, Front-End e Back-End
 
-## Back-End:
+## BACK-END:
 
-**foca-server**
+* **FOCA-SERVER**
 
 Esta componente é responsável por iniciar o servidor e por iniciar as dependências para os outros módulos.
 Este servidor utiliza um servidor web baseado em endpoints.
