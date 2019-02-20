@@ -25,7 +25,9 @@ implementação dos comandos de signup, login e logout
 
 criação de rotas para comandos de signup, login e logout
 
-##  Front-End:
+##  FRONT-END:
+
+A componente de front-end está localizada na pasta *APP*
 * **IMG**
 
  pasta com imagens a ser usadas na aplicação
@@ -33,7 +35,9 @@ criação de rotas para comandos de signup, login e logout
 * **JS**
 
 pasta de controlo entre input do utilizador e resposta por parte da aplicação
+* **VIEWS**
 
+representação grafica de cada funcionalidade da aplicação
 * **ENTRY**
 
 controlo da navegação na pagina
@@ -53,9 +57,7 @@ criar/editar grupos e inserir/remover equipas de um grupo (1)
 
 visualizar jogos das equipas de um grupo entre duas datas (1)
 
-* **VIEWS**
 
-representação grafica de cada funcionalidade da aplicação
  
 
 >(1)É necessário estar "logado" para visualizar
