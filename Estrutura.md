@@ -27,7 +27,7 @@ criação de rotas para comandos de signup, login e logout
 
 ##  FRONT-END:
 
-A componente de front-end está localizada na pasta *app* e contém as seguintes sub-categorias:
+A componente de front-end está localizada na pasta **app** e contém as seguintes sub-categorias:
 1) **IMG**
 
  pasta com imagens a ser usadas na aplicação
