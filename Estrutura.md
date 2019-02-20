@@ -6,54 +6,54 @@ Este projecto esta dividido em duas partes, Front-End e Back-End
 
 Esta componente é responsável por iniciar o servidor e por iniciar as dependências para os outros módulos.
 Este servidor utiliza um servidor web baseado em endpoints.
-* **foca-services**
+* **FOCA-SERVICES**
 
 Implementação dos serviços disponíveis pela aplicação
-* **foca-db**
+* **FOCA-DB**
 
 metodos de ligação a base de dados
-* **football-data**
+* **FOOTBALL-DATA**
 
 metodos de pesquisa na web api
-* **foca-web-api**
+* **FOCA-WEB-API**
 
 criação as rotas a serem executadas pelo servidor
-* **auth.js**
+* **AUTH.JS**
 
 implementação dos comandos de signup, login e logout
-* **auth-web-api**
+* **AUTH-WEB-API**
 
 criação de rotas para comandos de signup, login e logout
 
 ##  Front-End:
-* **img**
+* **IMG**
 
  pasta com imagens a ser usadas na aplicação
 
-* **js**
+* **JS**
 
 pasta de controlo entre input do utilizador e resposta por parte da aplicação
 
-* **entry**
+* **ENTRY**
 
 controlo da navegação na pagina
-* **home** 
+* **HOME** 
 
 pagina principal 
-* **competitions**
+* **COMPETITIONS**
 
 pesquisa de competições
-* **teamsFromLeague**
+* **TEAMSFROMLEAGUE**
 
 pesquisa de competições por id
-* **groups**
+* **GROUPS**
 
 criar/editar grupos e inserir/remover equipas de um grupo (1) 
-* **matches**
+* **MATCHES**
 
 visualizar jogos das equipas de um grupo entre duas datas (1)
 
-* **views**
+* **VIEWS**
 
 representação grafica de cada funcionalidade da aplicação
  
