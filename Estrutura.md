@@ -1,8 +1,10 @@
-Este projecto esta dividido em duas partes, servidor e cliente, respetivamente.
+Este projecto esta dividido em duas partes, Front-End e Back-End
 
-## Servidor:
+## Back-End:
 
-* foca-server -> criação do servidor 
+* foca-server
+Esta componente é responsável por iniciar o servidor e por iniciar as dependências para os outros módulos.
+Este servidor utiliza um servidor web baseado em endpoints.
 * foca-services -> Implementação dos serviços disponíveis pela aplicação
 * foca-db -> metodos de ligação a base de dados
 * football-data -> metodos de pesquisa na web api
@@ -10,7 +12,7 @@ Este projecto esta dividido em duas partes, servidor e cliente, respetivamente.
 * auth.js -> implementação dos comandos de signup, login e logout
 * auth-web-api-> criação de rotas para comandos de signup, login e logout
 
-##  Cliente:
+##  Front-End:
 1. img -> pasta com imagens a ser usadas na aplicação
 
 2. js -> pasta de controlo entre input do utilizador e resposta por parte da aplicação
