@@ -10,5 +10,6 @@
 ### Para testar as funcionalidades:
  1) iniciar o servidor com o seguinte comando ** node foca-server** na linha de comandos na pasta Projeto e:
  - no browser, visite a página http://localhost:3000
+
 ou
  - no postman, selecionar o ficheiro **FOCA_SERVICES.postman_collection** e executar os testes com 300ms delay.
