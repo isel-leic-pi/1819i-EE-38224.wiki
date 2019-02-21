@@ -1,6 +1,7 @@
 
 
-Neste Projecto foi pedido para criarmos uma aplicação Servidor Cliente que tem como objectivo a criação e manipulação de grupos de equipas de futebol que são fornecidas através do site www.futebol-data.org, para isso criamos a seguinte aplicação com a estrutura:
+Neste Projecto foi pedido criar uma aplicação Servidor Cliente que tem como objectivo a criação e manipulação de grupos de equipas de futebol que são fornecidas pelo site www.futebol-data.org através de uma interface web (hipermédia),que fornece acesso a algumas das funcionalidades deste site, fazendo para esse efeito uso da versão 2.0 da sua Web API.
+O processo de desenvolvimento desta aplicação envolveu 4 fases que envolveram vários ciclos de refactoring de forma a dar resposta ás funcionalidades pretendidas. 
 
 Estrutura da aplicação
 
