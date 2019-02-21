@@ -14,10 +14,10 @@ o foca-services é responsável por coordenar os acessos ás camadas de dados e 
 embora este módulo seja somente responsável pela implementação dos métodos para acesso à base de dados e por retorno dos objetos do domínio , esta implementação contém alguma lógica de negócio erradamente.
 * **FOOTBALL-DATA**
 
-metodos de pesquisa na web api
+Implementa métodos para acesso á API do football-data e retorna objetos do domínio.
 * **FOCA-WEB-API**
 
-criação as rotas a serem executadas pelo servidor
+Implementa as rotas a serem executadas pelo servidor e fornece os parâmetros necessários à camada de serviço
 * **AUTH.JS**
 
 implementação dos comandos de signup, login e logout
@@ -37,22 +37,24 @@ A componente de front-end está localizada na pasta **app** e contém as seguint
 pasta de controlo entre input do utilizador e resposta por parte da aplicação
 3) **VIEWS**
 
-representação grafica de cada funcionalidade da aplicação
+representação gráfica de cada funcionalidade da aplicação
 * **ENTRY**
 
-controlo da navegação na pagina
+controlo da navegação na página, nesta componente é contruída a página a ser apresentada ao utilizador.
 * **HOME** 
 
-pagina principal 
+pagina inícial
 * **COMPETITIONS**
 
 pesquisa de competições
 * **TEAMSFROMLEAGUE**
 
-pesquisa de competições por id
+pesquisa de equipas para a competição com id especificado
 * **GROUPS**
 
-criar/editar grupos e inserir/remover equipas de um grupo (1) 
+Este componente permite criar,editar e copiar grupos e inserir/remover equipas de um grupo (1)
+Nesta fase do trabalho fica também sujeita a diversas restrições que impedem a insersão de equipas iguais no mesmo grupo e a existência de grupos com o mesmo nome, seja a criar, editar ou copiar.
+ 
 * **MATCHES**
 
 visualizar jogos das equipas de um grupo entre duas datas (1)
