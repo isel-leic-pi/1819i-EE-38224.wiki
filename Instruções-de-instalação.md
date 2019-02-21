@@ -9,4 +9,4 @@
 
 ### Para testar as funcionalidades:
  - no browser, visite a página http://localhost:3000
- - no postman, selecionar o ficheiro *FOCA_SERVICES.postman_collection* e executar os testes com 300ms delay.
+ - no postman, selecionar o ficheiro **FOCA_SERVICES.postman_collection** e executar os testes com 300ms delay.
