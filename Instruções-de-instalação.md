@@ -1,4 +1,4 @@
-### De forma a ser possível executar esta aplicação, estes são os passos necessários a ser realizados:
+### De forma a ser possível executar esta aplicação, estes são os passos necessários a serem realizados:
 
 - instalar ElasticSearch
 - instalar NodeJs (versão 6.1.0 preferêncialmente)
