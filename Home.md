@@ -4,4 +4,6 @@
 
 .[Relatório](https://github.com/isel-leic-pi/LI51N-G15/wiki/Relatório)
 
+.[Instruções de instalação](https://github.com/isel-leic-pi/1819i-EE-38224/wiki/Instruções-de-instalação)
+
 
