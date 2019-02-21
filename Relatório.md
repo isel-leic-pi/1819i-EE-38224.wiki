@@ -5,9 +5,6 @@ O processo de desenvolvimento desta aplicação envolveu 4 fases que envolveram 
 
 Estrutura da aplicação:
 
-**FOCA**
-
-Com isto, o Utilizador apenas terá de interagir com a interface cliente onde cada iteração será traduzida nas seguintes rotas:
 
 **Rotas API**
 
