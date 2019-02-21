@@ -4,5 +4,5 @@ De forma a ser possível executar esta aplicação, estes são os passos necess�
 - instalar NodeJs (versão 6.1.0 preferêncialmente)
 - instalar git e fazer **clone** de git clone https://github.com/isel-leic-pi/1819i-EE-38224.git
 - na pasta *Projeto* executar os seguintes comandos:
-  *npm install
-  *node foca-server (caso falte algum módulo, será apresentado na consola e terá que fazer npm install <nome do módulo>
+ -  [Recent Changes] npm install
+ -  [Recent Changes] node foca-server (caso falte algum módulo, será apresentado na consola e terá que fazer npm install <nome do módulo>
