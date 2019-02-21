@@ -8,10 +8,10 @@ Esta componente é responsável por iniciar o servidor e por iniciar as dependê
 Este servidor utiliza um servidor web baseado em endpoints.
 * **FOCA-SERVICES**
 
-Implementação dos serviços disponíveis pela aplicação
+o foca-services é responsável por coordenar os acessos ás camadas de dados e implementar a lógica de negócio.
 * **FOCA-DB**
 
-metodos de ligação a base de dados
+embora este módulo seja somente responsável pela implementação dos métodos para acesso à base de dados e por retorno dos objetos do domínio , esta implementação contém alguma lógica de negócio erradamente.
 * **FOOTBALL-DATA**
 
 metodos de pesquisa na web api
