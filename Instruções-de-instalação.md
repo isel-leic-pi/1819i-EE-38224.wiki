@@ -1,0 +1,1 @@
+De forma a ser possível executar esta aplicação, estes são os passos necessários a ser realizados:
