@@ -190,8 +190,9 @@ PEDIDO:
 
    - **Método:** GET
    - **Path:** /foca/Groups/{{groupId}}/matches
+   - **Parâmetros:** {{groupId}} - id do grupo
    - **Query String:** ?dateFrom={{dateFrom}}&dateTo={{dateTo}}
-   - **Parâmetros:** {{groupId}} - id do grupo,{{dateFrom}}- data inicial, {{dateTo}}- data final
+   - **Query:** {{dateFrom}}- data inicial, {{dateTo}}- data final
 
 RESPOSTA:
 
