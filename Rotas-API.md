@@ -1,5 +1,8 @@
  **Rotas de comandos da API do Servidor**
 
+
+
+
 * **GET COMPETITIONS**
 
 PEDIDO:
