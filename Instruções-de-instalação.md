@@ -10,7 +10,7 @@
  (caso falte algum módulo, será apresentado na consola, fazer npm install <nome do módulo>)
 
 ### Para testar as funcionalidades:
- 1) iniciar o servidor com o seguinte comando **node foca-server** na linha de comandos dentro da pasta Projeto e:
+ 1) iniciar o servidor com o comando **node foca-server** na linha de comandos dentro da pasta Projeto e:
  - no browser, visite a página http://localhost:3000
 
 ou
