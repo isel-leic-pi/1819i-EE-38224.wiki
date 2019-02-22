@@ -26,7 +26,7 @@ PEDIDO:
 
    - **Método:** GET
    - **Path:** /competitions/{{competitionId}}/teams
-   - **Parâmetros:** competitionId - id da competição
+   - **Parâmetros:** {{competitionId}} - id da competição
 
 RESPOSTA:
 
