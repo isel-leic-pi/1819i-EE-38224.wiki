@@ -5,8 +5,8 @@
 Comando que obtém todas as Competições existentes na API Futebol-data, retornando uma array de objectos cujo cada objecto tem os campos id, name e description.
 
 * **GET http://<span/>localhost:3000/competitions/{{competitionId}}/teams**
-    - fdsf
-      - fsdfds
+ * abc
+    
 Comando que adquire, de acordo com um id passado como parâmetro, todas as equipas existentes numa competição retornando um objecto com um campo count que representa o numero de equipas na competição e um array de objectos cujo cada tem os campos id, name e founded.  
 
 * **POST http://<span/>localhost:3000/foca/groups?name={{groupName}}&description={{groupDescription}}**
