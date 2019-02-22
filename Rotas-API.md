@@ -55,11 +55,11 @@ PEDIDO:
 
 RESPOSTA:
 
-*StatusCode: 201*
+* StatusCode: 201
 
-*StatusCode: 400*
+* StatusCode: 400
 
-*StatusCode: 409*
+* StatusCode: 409
 
 * **POST http://<span/>localhost:3000/foca/auth/signup**
 
