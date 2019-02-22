@@ -1,8 +1,35 @@
  **Rotas de comandos da API do Servidor**
 
+* **GET COMPETITIONS**
+
+PEDIDO:
+
+   - **Método:** GET
+   - **Path:** /competitions
+
+RESPOSTA:
+
+**StatusCode: 200**
+
+**StatusCode: 503**
+
 * **GET http://<span/>localhost:3000/competitions**
 
 Comando que obtém todas as Competições existentes na API Futebol-data, retornando uma array de objectos cujo cada objecto tem os campos id, name e description.
+
+* **GET TEAMS BY COMPETITION ID**
+
+PEDIDO:
+
+   - **Método:** GET
+   - **Path:** /competitions/{{competitionId}}/teams
+   - **Parâmetros:** competitionId - id da competição
+
+RESPOSTA:
+
+**StatusCode: 200**
+  
+**StatusCode: 503**
 
 * **GET http://<span/>localhost:3000/competitions/{{competitionId}}/teams**
  * abc
