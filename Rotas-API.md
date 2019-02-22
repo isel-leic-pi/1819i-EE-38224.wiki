@@ -44,12 +44,11 @@ Comando que mostra informação de jogos de todas a equipas de um grupo entre du
 
 **ROTAS AUTH API**
 
-*SIGNUP*
-
-* **Método:** POST
-* **Path:** /auth/signup
-* **Content-Type:** application/json
-* **Body:** objeto User
+* *SIGNUP*
+ * **Método:** POST
+ * **Path:** /auth/signup
+ * **Content-Type:** application/json
+ * **Body:** objeto User
 
 * **POST http://<span/>localhost:3000/foca/auth/signup**
 
