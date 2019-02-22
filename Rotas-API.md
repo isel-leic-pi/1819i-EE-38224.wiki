@@ -42,7 +42,9 @@ Comando que remove uma equipa recebendo o id da equipa e o id do grupo cujo a me
 
 Comando que mostra informação de jogos de todas a equipas de um grupo entre duas datas, no formato YYYY-MM-DD e cujo o intervalo na exceda dois anos, escolhidas pelo utilizador. O servidor começa por obter as equipas do grupo de acordo com o id passado, de seguida é feito um pedido ao futebol-data para obter os jogos de todas equipas desse grupo, finalmente os jogos são ordenados cronologicamente e retornados no formato de array de objectos cujo cada objecto tem os campos id que corresponde ao id do jogo, competition que corresponde a competição do qual o jogo faz parte, hometeam corresponde a equipa que joga em casa, awayteam corresponde a equipa que joga fora, date corresponde a data do jogo e status corresponde a estado do jogo que pode ser SCHEDULED, LIVE, IN_PLAY, PAUSED, FINISHED, POSTPONED, SUSPENDED e CANCELED.    
 
-ROTAS AUTH API
+**ROTAS AUTH API**
+
+*SIGNUP*
 
 * **POST http://<span/>localhost:3000/foca/auth/signup**
 
