@@ -44,10 +44,10 @@ Comando que mostra informação de jogos de todas a equipas de um grupo entre du
 
 **ROTAS AUTH API**
 
+* **SIGNUP**
+
 PEDIDO:
 
-
-* **SIGNUP**
    - **Método:** POST
    - **Path:** /auth/signup
    - **Content-Type:** application/json
@@ -65,19 +65,37 @@ RESPOSTA:
 
 Comando cujo o intento é adicionar um novo utilizador à base de dados ElasticSearch com o index "localhost:9200/users", recebendo no objecto Json os campos Fullname, Username e Password, mas caso exista um user com a mesma informação, o pedido fica invalido.
 
-PEDIDO :
 * **LOGOUT**
+
+PEDIDO :
+
    - **Método:** POST
    - **Path:** /auth/logout
-   - **Content-Type:** application/json
-   - **Body:** objeto User
 
 RESPOSTA:
-**StatusCode:404
+
+*StatusCode:200*
 
 * **POST http://<span/>localhost:3000/foca/auth/logout**
 
 Comando que, como o nome indica, faz logout do user apagando a sua informação da sessão e dos cookies utilizando o modulo Passport.
+
+* **LOGIN**
+
+PEDIDO:
+
+   - **Método:** POST
+   - **Path:** /auth/login
+   - **Content-Type:** application/json
+   - **Body:** objeto User
+
+RESPOSTA:
+
+*StatusCode: 200*
+
+*StatusCode: 401*
+
+*StatusCode: 404*
 
 * **POST http://<span/>localhost:3000/foca/auth/login**
 
