@@ -7,7 +7,7 @@
 - ```npm install```
 - ```node foca-server```
 
- (caso falte algum módulo, será apresentado na consola e terá que fazer npm install <nome do módulo>)
+ (caso falte algum módulo, será apresentado na consola, fazer npm install <nome do módulo>)
 
 ### Para testar as funcionalidades:
  1) iniciar o servidor com o seguinte comando **node foca-server** na linha de comandos dentro da pasta Projeto e:
