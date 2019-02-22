@@ -4,7 +4,7 @@
 - instalar NodeJs (versão 6.1.0 preferêncialmente)
 - instalar git e fazer **clone** de https://github.com/isel-leic-pi/1819i-EE-38224.git
 ### Na pasta *Projeto* executar os seguintes comandos:
-```npm install```
+- ```npm install```
 - node foca-server (caso falte algum módulo, será apresentado na consola e terá que fazer npm install <nome do módulo>)
 
 ### Para testar as funcionalidades:
