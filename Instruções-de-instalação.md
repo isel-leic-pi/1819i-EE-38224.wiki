@@ -1,7 +1,7 @@
 ### De forma a ser possível executar esta aplicação, estes são os passos necessários a serem realizados:
 
 - instalar ElasticSearch ( garantir que o serviço se encontra ligado)
-- instalar NodeJs (versão 6 preferêncialmente)
+- instalar NodeJs (versão 6.1.0 preferêncialmente)
 - instalar git e fazer **clone** de https://github.com/isel-leic-pi/1819i-EE-38224.git
 ### Na pasta *Projeto* executar os seguintes comandos:
 - npm install
