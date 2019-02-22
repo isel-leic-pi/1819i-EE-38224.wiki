@@ -46,6 +46,11 @@ Comando que mostra informação de jogos de todas a equipas de um grupo entre du
 
 *SIGNUP*
 
+* **Método:** POST
+* **Path:** /auth/signup
+* **Content-Type:** application/json
+* **Body:** objeto User
+
 * **POST http://<span/>localhost:3000/foca/auth/signup**
 
 Comando cujo o intento é adicionar um novo utilizador à base de dados ElasticSearch com o index "localhost:9200/users", recebendo no objecto Json os campos Fullname, Username e Password, mas caso exista um user com a mesma informação, o pedido fica invalido.
